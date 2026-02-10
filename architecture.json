@@ -1,0 +1,160 @@
+{
+  "book_id": "the-burning-library",
+  "title": "The Burning Library",
+  "tagline": "A son must write his own story before his father burns all the others.",
+  "target_words": 70000,
+  "actual_words": 67990,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Anxiety of Influence",
+    "The Death of the Author",
+    "Material vs. Mythical Inheritance",
+    "Latin American Literary Legacy"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Ultimate Critical Act",
+      "words": 2830
+    },
+    {
+      "ch": 2,
+      "title": "The Archive Vulture",
+      "words": 2830
+    },
+    {
+      "ch": 3,
+      "title": "The Diaspora of Ghosts",
+      "words": 2830
+    },
+    {
+      "ch": 4,
+      "title": "The Perónist Poster Eyes",
+      "words": 2830
+    },
+    {
+      "ch": 5,
+      "title": "The Smell of Grease and Accomplishment",
+      "words": 2830
+    },
+    {
+      "ch": 6,
+      "title": "Walking, Talking Appendix",
+      "words": 2830
+    },
+    {
+      "ch": 7,
+      "title": "The First Sentence of Your Book",
+      "words": 2830
+    },
+    {
+      "ch": 8,
+      "title": "The Autopsy",
+      "words": 2830
+    },
+    {
+      "ch": 9,
+      "title": "Blood in the Gutter",
+      "words": 2830
+    },
+    {
+      "ch": 10,
+      "title": "Angels in the Attic",
+      "words": 2830
+    },
+    {
+      "ch": 11,
+      "title": "The Prism of Legacy",
+      "words": 2830
+    },
+    {
+      "ch": 12,
+      "title": "The Stanford Chequebook",
+      "words": 2830
+    },
+    {
+      "ch": 13,
+      "title": "The Magnifying Glass Hovers",
+      "words": 2830
+    },
+    {
+      "ch": 14,
+      "title": "Write the Rot",
+      "words": 2830
+    },
+    {
+      "ch": 15,
+      "title": "The Carcass and the Bullfighter",
+      "words": 2830
+    },
+    {
+      "ch": 16,
+      "title": "A Sorcerer in a Sunlit Circle",
+      "words": 2830
+    },
+    {
+      "ch": 17,
+      "title": "The Son Holding the Glass",
+      "words": 2830
+    },
+    {
+      "ch": 18,
+      "title": "Myths are Waterproof",
+      "words": 2830
+    },
+    {
+      "ch": 19,
+      "title": "The Fire Out There",
+      "words": 2830
+    },
+    {
+      "ch": 20,
+      "title": "The Weight of Empty Hands",
+      "words": 2830
+    },
+    {
+      "ch": 21,
+      "title": "The Proper Order of Things",
+      "words": 2830
+    },
+    {
+      "ch": 22,
+      "title": "The Power of Erasure",
+      "words": 2830
+    },
+    {
+      "ch": 23,
+      "title": "The First Draft of Oblivion",
+      "words": 2830
+    },
+    {
+      "ch": 24,
+      "title": "A Correction",
+      "words": 2830
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a character discovers a single, annotated page their father *didn't* burn, and it changes everything.",
+      "Create a monologue from Valeria's father, the mechanic, explaining a complex repair, using it as a metaphor for fixing a broken family or country.",
+      "Write the 'archive vulture's' field notes after his first meeting with Beto, revealing what he truly wants from the collection.",
+      "Imagine a chapter written from the perspective of the burning book itself—*Hopscotch*—as it experiences its own 'erasure'."
+    ],
+    "technical": [
+      "Build a 'Burning Library' interactive website where users can focus a virtual magnifying glass on text to 'burn' it away, revealing new text beneath—a metaphor for palimpsest and revision.",
+      "Create a generative text tool that takes a famous Boom passage and introduces 'erasure' (Beto's influence) and 'gutter blood' (Bolaño/Valeria's influence) to create a new, conflicted hybrid style."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Julio Cortázar (playful structure, literary games)",
+      "Roberto Bolaño (visceral realism, generational spite)",
+      "Susan Sontag (the metaphysics of erasure, against interpretation)",
+      "Jorge Luis Borges (libraries as infinite, paradoxical spaces)"
+    ]
+  },
+  "cover_prompt": "A young man, his face etched with desperation and intellectual fervor, frantically transcribing words from a crumbling manuscript onto his own skin by candlelight, [while behind him in the vast, shadowy library, his father's silhouetted figure ignites towering shelves of books with a torch, the flames consuming centuries of stories], [in the atmospheric, magical realist style of Leonora Carrington and the textured, symbolic detail of José Guadalupe Posada's engravings, blending tangible reality with surreal metaphor], [book cover framing, a centered and intimate composition viewed from a low angle to emphasize the towering, burning shelves and the son's defiant act, dramatic and claustrophobic], [tense chiaroscuro lighting with the warm, dangerous glow of fire contrasting deep, cool shadows, a color palette of burnt umber, ash gray, parchment yellow, and blood crimson], [masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev]."
+}
